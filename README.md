@@ -19,6 +19,7 @@ Works with any agent that supports the [Agent Skills](https://agentskills.io/hom
 > **Also by Chainstack**
 > - [**pumpfun-cli**](https://github.com/chainstacklabs/pumpfun-cli) — the command-line tool this skill drives; usable on its own by humans and scripts.
 > - [**pumpfun-bonkfun-bot**](https://github.com/chainstacklabs/pumpfun-bonkfun-bot) — trading and sniping bot for the same venues: watches for new coins, buys, and exits on a strategy you configure.
+> - [**polyclaw**](https://github.com/chainstacklabs/polyclaw) — the same kind of agent skill for trading Polymarket prediction markets.
 
 ---
 
