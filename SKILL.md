@@ -8,10 +8,10 @@ description: >
   covers pump.fun token launch, migration, wallet management, and token
   discovery. Use when the user wants to trade, swap, buy, sell, launch, or
   manage pump.fun, letsbonk.fun or StonkFun tokens.
-compatibility: "Requires uv and pumpfun-cli 0.4.0 or later (install via uv from github.com/chainstacklabs/pumpfun-cli)"
+compatibility: "Requires uv and pumpfun-cli 0.5.1 or later (install via uv from github.com/chainstacklabs/pumpfun-cli)"
 metadata:
   author: chainstacklabs
-  version: "0.4.0"
+  version: "0.5.1"
   category: crypto-trading
   requires:
     bins: ["uv", "pumpfun"]
@@ -35,7 +35,7 @@ uv tool install git+https://github.com/chainstacklabs/pumpfun-cli.git
 uv tool install --force git+https://github.com/chainstacklabs/pumpfun-cli.git
 ```
 
-This installs `pumpfun` globally — available from any directory. `pumpfun --version` should report 0.4.0 or later: from November 25, 2026 pump.fun rejects trades from versions before 0.3.2, before 0.3.3 `collect-creator-fee` misses fees still waiting on your coins, before 0.3.5 selling everything leaves the empty token account and its rent behind, before 0.3.6 `wallet close-atas` fails outright when one empty account still holds withheld transfer fees, before 0.3.7 `close-atas`, `drain` and `collect-creator-fee` stop partway and need another run, and before 0.4.0 commands report a transaction as done once it is sent, whether or not it lands.
+This installs `pumpfun` globally — available from any directory. `pumpfun --version` should report 0.5.1 or later: from November 25, 2026 pump.fun rejects trades from versions before 0.3.2, before 0.3.3 `collect-creator-fee` misses fees still waiting on your coins, before 0.3.5 selling everything leaves the empty token account and its rent behind, before 0.3.6 `wallet close-atas` fails outright when one empty account still holds withheld transfer fees, before 0.3.7 `close-atas`, `drain` and `collect-creator-fee` stop partway and need another run, before 0.4.0 commands report a transaction as done once it is sent, whether or not it lands, and before 0.5.1 every trade on a LaunchLab curve fails on-chain with error 6002.
 
 ## Pre-Trade Checklist
 
@@ -189,7 +189,7 @@ These apply to ALL commands:
 | "graduated to Raydium AMM v4" | The LaunchLab coin migrated somewhere this CLI can't trade | Don't trade it with this CLI |
 | "getProgramAccounts" | The RPC won't search LaunchLab pools for a coin priced in something other than SOL | Use an RPC that serves `getProgramAccounts` |
 | "Could not search for fees waiting on your coins" from `collect-creator-fee` (`sweep_warning` in JSON), also on a "vaults hold no creator fees" error | The RPC refused `getProgramAccounts`, so only the vaults were checked; fees still waiting on your coins were missed, even when it reports nothing to collect | Use an RPC that serves `getProgramAccounts` |
-| "pump.fun API returned HTTP 403" from `tokens` | pump.fun's listing API refused the request; it is unofficial and changes without notice | Upgrade the CLI if `pumpfun --version` is below 0.4.0; otherwise listings are unavailable, ask the user for the mint |
+| "pump.fun API returned HTTP 403" from `tokens` | pump.fun's listing API refused the request; it is unofficial and changes without notice | Upgrade the CLI if `pumpfun --version` is below 0.5.1; otherwise listings are unavailable, ask the user for the mint |
 
 ## Full Command Reference
 
