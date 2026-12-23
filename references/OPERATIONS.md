@@ -41,7 +41,7 @@ Launch a new token on pump.fun (create_v2 + extend_account). With `--buy`, the o
 | `--uri` | TEXT | Yes | Hosted metadata JSON; pump.fun no longer accepts anonymous uploads |
 | `--buy` | FLOAT | No | Opening buy, in the quote asset |
 | `--quote-mint` | TEXT | No | Price the coin in this mint instead of SOL; the wallet must hold it to buy |
-| `--creator-fee-bps` | INTEGER | No | Creator fee; only applies to a coin priced in a QuoteControl mint |
+| `--creator-fee-bps` | INTEGER | No | Creator fee; only applies to a coin priced in a QuoteControl mint (default: pump.fun's current minimum) |
 | `--holder-reward` | FLAG | No | Pay the creator fee to holders instead of the creator |
 | `--mayhem` | FLAG | No | Enable mayhem mode (SOL coins only) |
 | `--slippage` | INTEGER | No | Slippage for the opening buy (default 15) |
