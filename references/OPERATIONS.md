@@ -124,6 +124,10 @@ Check SOL balance (no password needed).
 ### `pumpfun wallet tokens`
 List all token accounts with balances (no password needed).
 
+| Option | Type | Description |
+|---|---|---|
+| `--show-empty` | FLAG | Include zero-balance token accounts |
+
 ### `pumpfun wallet transfer <recipient> <amount>`
 Transfer SOL or tokens to another wallet. Amount can be a number or `all`.
 
@@ -178,14 +182,14 @@ Tokens closest to bonding curve completion, as pump.fun ranks them.
 | `--limit` / `-n` | INTEGER | 20 | Number of tokens to show |
 
 ### `pumpfun tokens recommended [--limit N]`
-Recommended tokens by pump.fun. pump.fun serves at most 10.
+Recommended tokens by pump.fun. pump.fun serves at most 10 across all chains, and the CLI keeps only the pump.fun coins, so expect fewer.
 
 | Option | Type | Default | Description |
 |---|---|---|---|
 | `--limit` / `-n` | INTEGER | 10 | Number of tokens to show |
 
 ### `pumpfun tokens search <query> [--limit N]`
-Search tokens by name or ticker, older coins included. Searching by mint address does not work; use `pumpfun info <mint>`.
+Search tokens by name or ticker, older coins included. A mint address finds that coin too; for its on-chain state use `pumpfun info <mint>`.
 
 | Option | Type | Default | Description |
 |---|---|---|---|
